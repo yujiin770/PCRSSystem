@@ -142,7 +142,7 @@ Public Class LoginForm
     Private Sub FrgtPassword_LinkClicked(ByVal sender As System.Object, ByVal e As System.Windows.Forms.LinkLabelLinkClickedEventArgs) Handles FrgtPassword.LinkClicked
         ' This simply informs the user what to do.
         ' A more advanced system might send an email, but this is a secure, manual approach.
-        MsgBox("To reset your password, please contact an Administrator.",
+        MsgBox("To reset your password, please contact an Administrators immediately",
                MsgBoxStyle.Information, "Password Reset")
     End Sub
 
